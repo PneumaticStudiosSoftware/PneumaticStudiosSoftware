@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="motor-v8.gif" width="100%" alt="Pneumatic Studios - V8 Engine Animation"/>
+  <img src="assets/motor-v8.gif" width="100%" alt="Pneumatic Studios - V8 Engine Animation"/>
 
   **Independent Software Development Studio**
 
